@@ -5,13 +5,13 @@ acestream://8c67cdb5ba81976662c3a67984a9545d9cfb0f70
 acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MPLUS.png" tvg-id="Movistar Plus HD" group-title="MOVISTAR", MOVISTAR PLUS FHD --> ELCANO
 acestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
-#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MORIG.png" tvg-id="M+ Originales HD" group-title="MOVISTAR", MOVISTAR ORIGINALES FHD --> NEW ERA III no
+#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MORIG.png" tvg-id="M+ Originales HD" group-title="MOVISTAR", MOVISTAR ORIGINALES FHD --> NEW ERA III
 acestream://60a59a6259b6d4cb5b826e1847cd0af0a7ecc1ce
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MORIG.png" tvg-id="M+ Originales HD" group-title="MOVISTAR", M+ Originales HD Spain --> NEW LOOP
 acestream://fcfe83e9b75169730fedf7375127c0190443972e
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MORIG.png" tvg-id="M+ Originales HD" group-title="MOVISTAR", MOVISTAR ORIGINALES FHD 
 acestream://0364449064d322a1bc0f97d568452053810ef8bc
-#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MV1.png" tvg-id="M+ Estrenos HD" group-title="MOVISTAR", MOVISTAR ESTRENOS FHD --> NEW ERA III no
+#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MV1.png" tvg-id="M+ Estrenos HD" group-title="MOVISTAR", MOVISTAR ESTRENOS FHD --> NEW ERA III
 acestream://fe6dead974cebbb7626458a763ff0e2150dffbe0
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MHITS.png" tvg-id="M+ Hits HD" group-title="MOVISTAR", MOVISTAR HITS FHD --> NEW ERA III
 acestream://0bb012ac0e815b413831687a4a9b61777b3338f4
@@ -33,9 +33,9 @@ acestream://fc469b1e22f9a75bf7079995876955b9b293ef7e
 acestream://f4e37b63fb042d90528585741a39851af543deca
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/DCESP.png" tvg-id="M+ Cine Español" group-title="MOVISTAR", M+ CINE ESPAÑOL HD Spain --> NEW LOOP no
 acestream://812151e00822387172fb695f526415c45ad8cd1b
-#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MROMA.png" tvg-id="M+ THRILLER HD" group-title="MOVISTAR", M+ THRILLER HD
+#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MROMA.png" tvg-id="M+ Thriller" group-title="MOVISTAR", M+ THRILLER HD
 acestream://c8a8710788e86761c4c702ee5cb7164e2a0e2d7a
-#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MROMA.png" tvg-id="M+ THRILLER HD" group-title="MOVISTAR", M+ THRILLER  HD --> NEW LOOP
+#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MROMA.png" tvg-id="M+ Thriller HD" group-title="MOVISTAR", M+ THRILLER  HD --> NEW LOOP
 acestream://3e38995391f980d060508c93ab1783cc4d7c42b6
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MROMA.png" tvg-id="M+ THRILLER HD" group-title="MOVISTAR", M+ THRILLER  HD
 acestream://07473038aa16ed164f5989234fafd303eecf67dc
@@ -43,7 +43,7 @@ acestream://07473038aa16ed164f5989234fafd303eecf67dc
 acestream://060f90e77ec1f3478ef81b58569c0158b7851af5
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MINDI.png" tvg-id="M+ Indie HD" group-title="MOVISTAR", M+ Indie
 acestream://205cf36437bf4e0643398f62f212832d4b8e271f
-#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/TERROR.png" tvg-id="M+ NAVIDAD HD" group-title="MOVISTAR", M+ NAVIDAD
+#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/TERROR.png" tvg-id="M+ Navidad HD" group-title="MOVISTAR", M+ NAVIDAD
 acestream://b331dcd389eaf6d4af356245cc0a02a3c478d3ed
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/TERROR.png" tvg-id="M+ NAVIDAD HD" group-title="MOVISTAR", M+ NAVIDAD --> NEW LOOP
 acestream://17ad42b190bd0327984ea7efee661564a61bfc5b
