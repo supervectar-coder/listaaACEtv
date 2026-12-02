@@ -45,9 +45,9 @@ acestream://060f90e77ec1f3478ef81b58569c0158b7851af5
 acestream://205cf36437bf4e0643398f62f212832d4b8e271f
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/TERROR.png" tvg-id="M+ Navidad" group-title="MOVISTAR", M+ NAVIDAD
 acestream://b331dcd389eaf6d4af356245cc0a02a3c478d3ed
-#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/TERROR.png" tvg-id="M+ NAVIDAD" group-title="MOVISTAR", M+ NAVIDAD --> NEW LOOP
+#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/TERROR.png" tvg-id="M+ Navidad" group-title="MOVISTAR", M+ NAVIDAD --> NEW LOOP
 acestream://17ad42b190bd0327984ea7efee661564a61bfc5b
-#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/SCI-FI.png" tvg-id="SyFy HD" group-title="MOVISTAR", SYFY 
+#EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/SCI-FI.png" tvg-id="SyFy" group-title="MOVISTAR", SYFY 
 acestream://0abff11099cfe1bb45fac7fd29e996a68a9f1463
 #EXTINF:-1 tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CL13.png" tvg-id="Calle 13 HD" group-title="MOVISTAR", CALLE 13 HD --> NEW ERA III no
 acestream://296007b6a8c2ea9ceb7d6528f5e5e109c3142fa0
